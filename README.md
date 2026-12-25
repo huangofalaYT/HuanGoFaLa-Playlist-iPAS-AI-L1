@@ -2,7 +2,7 @@
 
 ## PlayList: iPAS AI 應用規劃師（初級）
 -----------------
-- **第 1 集：AI 的定義與分類**（30 分鐘）　[[YouTube](https://youtu.be/TlgVP28ARTE) | [圖解講義](https://github.com/huangofalaYT/HuanGoFaLa-Playlist-iPAS-AI-L1/raw/main/iPAS-AI-L1-L11101/iPAS-AI-L1-L11101-handout.pdf)]
+- **第 1 集：AI 的定義與分類**（30 分鐘）　[[YouTube](https://youtu.be/TlgVP28ARTE) | [圖解講義](https://github.com/huangofalaYT/HuanGoFaLa-Playlist-iPAS-AI-L1/blob/main/iPAS-AI-L1-L11101/iPAS-AI-L1-L11101-handout.pdf)]
   AI 定義、自動化與 AI、能力範圍、規則與學習、三層關係與三種學習方式，帶做 3 個例題，再練 10 題。給沒有程式或數學背景的考生。
 
 -----------------
